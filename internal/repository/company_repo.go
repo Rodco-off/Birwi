@@ -21,26 +21,26 @@ func (repo *CompanyRepository) Update(sub *domain.Company) error {
 	return repo.db.Save(sub).Error
 }
 
-func (repo *CompanyRepository) GetByID(id uint) (*domain.Company, error) {
+func (repo *CompanyRepository) GetByName(name string) (*domain.Company, error) {
 	var company domain.Company
-	if err := repo.db.First(&company, id).Error; err != nil {
+	if err := repo.db.Where("name = ?", name).First(&company).Error; err != nil {
 		return nil, err
 	}
 	return &company, nil
 }
 
-func (repo *CompanyRepository) GetAll() ([]domain.Company, error) {
-	var companies []domain.Company
-	if err := repo.db.Find(&companies).Error; err != nil {
+func (repo *CompanyRepository) GetByINN(inn uint) (*domain.Company, error) {
+	var company domain.Company
+	if err := repo.db.Where("INN = ?", inn).First(&company).Error; err != nil {
 		return nil, err
 	}
-	return companies, nil
+	return &company, nil
 }
 
-func (repo *CompanyRepository) GetByCompanyType(sub *domain.Company) error {
+func (repo *CompanyRepository) GetByCompanyType(companyType string) (*[]domain.Company, error) {
 	var companies []domain.Company
-	if err := repo.db.Where("company_type = ?", sub.CompanyType).Find(&companies).Error; err != nil {
-		return err
+	if err := repo.db.Where("company_type = ?", companyType).Find(&companies).Error; err != nil {
+		return nil, err
 	}
-	return nil
+	return &companies, nil
 }

@@ -20,5 +20,4 @@ func main() {
 
 	companyRepo := repository.NewCompanyRepository(conn)
 	companyReportRepo := repository.NewCompanyReportRepository(conn)
-
 }
