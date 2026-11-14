@@ -1,31 +1,37 @@
 package handler
 
 import (
+	"net/http"
 	"strconv"
 
-	"github.com/Rodco-off/Birwi/internal/domain"
 	"github.com/Rodco-off/Birwi/internal/repository"
 	"github.com/Rodco-off/Birwi/utils/helpers"
 	"github.com/labstack/echo"
 )
 
-type SearchHandler struct {
+type SearchCompanyHandler struct {
 	repo repository.CompanyRepository
 }
 
-func NewSearchHandler(repo repository.CompanyRepository) *SearchHandler {
-	return &SearchHandler{repo: repo}
+func NewSearchHandler(repo repository.CompanyRepository) *SearchCompanyHandler {
+	return &SearchCompanyHandler{repo: repo}
 }
 
-func (handler *SearchHandler) SearchCompany(cont echo.Context) (*domain.Company, error) {
+func (handler *SearchCompanyHandler) SearchCompany(cont echo.Context) error {
 	query := cont.QueryParam("query")
 
-	if check := helpers.IsValidUint(query); check {
-		res, _ := strconv.ParseUint(query, 10, 64)
+	if check := helpers.IsNumeric(query); check {
+		res, _ := strconv.ParseFloat(query, 64)
 		company, err := handler.repo.GetByINN(uint(res))
-		return company, err
+		if err != nil {
+			return cont.JSON(http.StatusInternalServerError, map[string]any{"error": err.Error()})
+		}
+		return cont.JSON(http.StatusOK, company)
 	}
 
 	company, err := handler.repo.GetByName(query)
-	return company, err
+	if err != nil {
+		return cont.JSON(http.StatusInternalServerError, map[string]any{"error": err.Error()})
+	}
+	return cont.JSON(http.StatusOK, company)
 }

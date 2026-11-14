@@ -1,9 +1,9 @@
 package handler
 
 import (
+	"net/http"
 	"strconv"
 
-	"github.com/Rodco-off/Birwi/internal/domain"
 	"github.com/Rodco-off/Birwi/internal/repository"
 	"github.com/labstack/echo"
 )
@@ -16,9 +16,13 @@ func NewGetInfoCompanyHandler(repo repository.CompanyRepository) *GetInfoCompany
 	return &GetInfoCompanyHandler{repo: repo}
 }
 
-func (handler *GetInfoCompanyHandler) GetInfoCompany(cont echo.Context) (*domain.Company, error) {
+func (handler *GetInfoCompanyHandler) GetInfoCompany(cont echo.Context) error {
 	query := cont.QueryParam("query")
-	res, _ := strconv.ParseUint(query, 10, 64)
+	res, _ := strconv.ParseFloat(query, 64)
 	company, err := handler.repo.GetByINN(uint(res))
-	return company, err
+	if err != nil {
+		return cont.JSON(http.StatusInternalServerError, map[string]any{"error": err.Error()})
+	}
+
+	return cont.JSON(http.StatusOK, company)
 }

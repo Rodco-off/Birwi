@@ -5,7 +5,9 @@ import (
 
 	"github.com/Rodco-off/Birwi/internal/config"
 	"github.com/Rodco-off/Birwi/internal/db"
+	"github.com/Rodco-off/Birwi/internal/handler"
 	"github.com/Rodco-off/Birwi/internal/repository"
+	"github.com/Rodco-off/Birwi/internal/router"
 )
 
 func main() {
@@ -20,4 +22,10 @@ func main() {
 
 	companyRepo := repository.NewCompanyRepository(conn)
 	companyReportRepo := repository.NewCompanyReportRepository(conn)
+
+	handlSearchCompany := handler.NewSearchHandler(*companyRepo)
+	handlerGetCompany := handler.NewGetInfoCompanyHandler(*companyRepo)
+
+	router := router.NewRouter(handlSearchCompany, handlerGetCompany)
+	
 }

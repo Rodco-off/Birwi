@@ -2,7 +2,7 @@ package helpers
 
 import "strconv"
 
-func IsValidUint(value string) bool {
-	_, err := strconv.ParseUint(value, 10, 64)
+func IsNumeric(value string) bool {
+	_, err := strconv.ParseFloat(value, 64)
 	return err == nil
 }
