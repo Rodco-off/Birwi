@@ -14,7 +14,7 @@ type Config struct {
 	UserDB     string
 	PasswordDB string
 	DBName     string
-	ServerPort uint
+	ServerPort string
 	DBSSLMode  string
 }
 
@@ -53,7 +53,7 @@ func NewConfig() (*Config, error) {
 		return nil, err
 	}
 
-	ServerPort, err := GetEnv[uint]("SERVER_PORT")
+	ServerPort, err := GetEnv[string]("SERVER_PORT")
 	if err != nil {
 		return nil, err
 	}
