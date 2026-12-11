@@ -1,6 +1,8 @@
 package helpers
 
-import "strconv"
+import (
+	"strconv"
+)
 
 func IsNumeric(value string) bool {
 	_, err := strconv.ParseFloat(value, 64)

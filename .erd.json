@@ -1,0 +1,813 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 16,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03hc928zyjcxhkb484i6xx4i4",
+      "03hc95tc1pas8alkv16hvguly",
+      "03hc97mf571ipwuw7aztwi1r5",
+      "03hc980wk62x2216bj9r6fgkp",
+      "03hdbo6ha7qeovvgavnrtqx2j",
+      "03hc91fi7gyj77h38eouq3xxj"
+    ],
+    "relationshipIds": [
+      "03hdbt1c8d9jc0jdn7nao631s",
+      "03hdbspn2enue2hkdc2jpmpky",
+      "03hdbsr0ki7px9irt6chrjf3c",
+      "03hdbsta2guhk2p3y6q16sm8v",
+      "03hdbt4oy8wtl23mlhsjjz4f6"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "03hc91fi7gyj77h38eouq3xxj": {
+        "id": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "company",
+        "comment": "Компания",
+        "columnIds": [
+          "03hc91oaupf2abnnb1azckfi4",
+          "03hc91oup8tzbiaa7ks6mtwkl",
+          "03hc938tc6qpiwvaqatttwq1e",
+          "03hc91oxgl7pbqtnevsmykrgc",
+          "03hc91oy6v8gre9b44a8j0f3f",
+          "03hc91oyv64c6eo4htnfufiwx",
+          "03hc91ozjh42zdiupdold9hky",
+          "03hc91ygjbs767tadd00d464w",
+          "03hcogf0wfoxulwlkpwrdarbq",
+          "03hcogf339rv98161ougirwmf",
+          "03hc91z0lgmlhu6da5fb63ryn",
+          "03hdbspn2enue2hkdc0t3lw27"
+        ],
+        "ui": {
+          "x": 1033.6115,
+          "y": 17.7773
+        }
+      },
+      "03hc928zyjcxhkb484i6xx4i4": {
+        "id": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "financial_report",
+        "comment": "Отчёты компаний",
+        "columnIds": [
+          "03hc92bn6mo9let5hg6anzvpr",
+          "03hc93vhn1ck7r8k9lg65e5qs",
+          "03hc93vidgy6zvo3ma3l2abxc",
+          "03hc93vj7p5lvr1zxv8dr0jwk",
+          "03hc93vjya5yte9494rt7x3zp",
+          "03hc93vkmkzrefmnpgd1jeilc",
+          "03hc93vl8wvfxuuy7ervvkz6e",
+          "03hc93vlv8pv8moy0mi6ko0kg",
+          "03hc93vmgie3vhpyuocfnycf7",
+          "03hc93vn7umznh5wmljzo8q9o",
+          "03hc95kqc1gptoc25qva6nthe",
+          "03hc97ga6x1hjip20hn899cun",
+          "03hdbsr0ki7px9irt69ody57e"
+        ],
+        "ui": {
+          "x": 153,
+          "y": -77
+        }
+      },
+      "03hc95tc1pas8alkv16hvguly": {
+        "id": "03hc95tc1pas8alkv16hvguly",
+        "name": "securities",
+        "comment": "Ценные бумаги",
+        "columnIds": [
+          "03hc95v8azzut28hm0nc10wiv",
+          "03hc95v90d2i3a5h9potxgxbg",
+          "03hc95vboo3d2evijae1wc1kk",
+          "03hc95v9pkzen29t92pvr3hdn",
+          "03hc95vacz0r1ns2ymqu2izwv",
+          "03hc95vb19zdmieq9zwj7zzts",
+          "03hc95vcc29xajp8m6jl3a0ck",
+          "03hdj5166fuf9watkstal7pil",
+          "03hc95vd0d6dwrb1uxeonh8tw",
+          "03hc95vdlmqu21vo1dsgqb59a",
+          "03hdbr0pdet63iq30599fyrc9",
+          "03hdbqtotukqeiu2kxtbvo9w0"
+        ],
+        "ui": {
+          "x": 468.8471,
+          "y": 410
+        }
+      },
+      "03hc97mf571ipwuw7aztwi1r5": {
+        "id": "03hc97mf571ipwuw7aztwi1r5",
+        "name": "company_activities",
+        "comment": "Род деятельности компании",
+        "columnIds": [
+          "03hc97nsfp7v8gddxief3etg3",
+          "03hc97nt45oogr7ltyi9r893q",
+          "03hc97nuy2xeelybaz6yvrtpp",
+          "03hc97ntpf9vwcli63bfh2ee9",
+          "03hc97nucnw7hktivbqdziiio",
+          "03hdbsta2bcllc4zvk6umbkvs"
+        ],
+        "ui": {
+          "x": -99,
+          "y": 528
+        }
+      },
+      "03hc980wk62x2216bj9r6fgkp": {
+        "id": "03hc980wk62x2216bj9r6fgkp",
+        "name": "company_metric",
+        "comment": "Фундаментальные показатели компании",
+        "columnIds": [
+          "03hc9821pylflbzxiwr4b7zrs",
+          "03hc98252f086n9co1untvd0y",
+          "03hc9av5ejt1322pplwwsvcux",
+          "03hc9825pt3f6z8jsqkpeja82",
+          "03hdbs8bsut14jd8z5eytijex",
+          "03hdbrriik2msdufvh1u24ww9",
+          "03hdbrwvp0w7eccq2i6nmdipq",
+          "03hdbs1o5icy67ef1tqzbzs94",
+          "03hc98hr3fh9albxvf7xbnsxz",
+          "03hdbt4oy8wtl23mlhpq1dkec"
+        ],
+        "ui": {
+          "x": 1270.4168,
+          "y": 481.9584
+        }
+      },
+      "03hdbo6ha7qeovvgavnrtqx2j": {
+        "id": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "securities_metric",
+        "comment": "Рыночные метрики",
+        "columnIds": [
+          "03hdbod30wnv7hq1riky9mfpp",
+          "03hdbod3q4eozh76ap1g5le9i",
+          "03hdbod4ekr12qbgyplamm9y9",
+          "03hdbod57wap9eg9g9k3dhhw1",
+          "03hdboy5pk1q5nfi54cruspuc",
+          "03hdboy6csovttfr9mi2q5ct1",
+          "03hdboy6z4gm4uvyx6kt7sp79",
+          "03hdbpwa8y9a9099vf2ixyv66",
+          "03hdboy7lggobx7592iq8bl08",
+          "03hdboy87xpedrvonb69z0lc0",
+          "03hdbpbd5kj0t2sh5dceen5s6",
+          "03hdbyvnpc0l9sg7gosfqz8ut",
+          "03hdbpef0lvj82tr1z2dw4z6k",
+          "03hdbt1c8d9jc0jdn7l76lz50"
+        ],
+        "ui": {
+          "x": 996.1756,
+          "y": 905.408
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03hc91oaupf2abnnb1azckfi4": {
+        "id": "03hc91oaupf2abnnb1azckfi4",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "id",
+        "comment": "айди компании",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hc91oup8tzbiaa7ks6mtwkl": {
+        "id": "03hc91oup8tzbiaa7ks6mtwkl",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "inn",
+        "comment": "ИНН",
+        "dataType": "varchar(12)",
+        "options": 0
+      },
+      "03hc91oxgl7pbqtnevsmykrgc": {
+        "id": "03hc91oxgl7pbqtnevsmykrgc",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "kpp",
+        "comment": "КПП",
+        "dataType": "varchar(9)",
+        "options": 0
+      },
+      "03hc91oy6v8gre9b44a8j0f3f": {
+        "id": "03hc91oy6v8gre9b44a8j0f3f",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "name",
+        "comment": "название",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hc91oyv64c6eo4htnfufiwx": {
+        "id": "03hc91oyv64c6eo4htnfufiwx",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "short_name",
+        "comment": "сокращенное название",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hc91ozjh42zdiupdold9hky": {
+        "id": "03hc91ozjh42zdiupdold9hky",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "adress",
+        "comment": "адрес",
+        "dataType": "text",
+        "options": 8
+      },
+      "03hc91ygjbs767tadd00d464w": {
+        "id": "03hc91ygjbs767tadd00d464w",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "website",
+        "comment": "сайт",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hc91z0lgmlhu6da5fb63ryn": {
+        "id": "03hc91z0lgmlhu6da5fb63ryn",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "registration_date",
+        "comment": "дата регитсрации",
+        "dataType": "date",
+        "options": 0
+      },
+      "03hc938tc6qpiwvaqatttwq1e": {
+        "id": "03hc938tc6qpiwvaqatttwq1e",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "ogrn",
+        "comment": "ОГРН",
+        "dataType": "varchar(15)",
+        "options": 0
+      },
+      "03hcogf0wfoxulwlkpwrdarbq": {
+        "id": "03hcogf0wfoxulwlkpwrdarbq",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "phone",
+        "comment": "номер телефона",
+        "dataType": "varchar(15)",
+        "options": 0
+      },
+      "03hcogf339rv98161ougirwmf": {
+        "id": "03hcogf339rv98161ougirwmf",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "email",
+        "comment": "почта",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hdbspn2enue2hkdc0t3lw27": {
+        "id": "03hdbspn2enue2hkdc0t3lw27",
+        "tableId": "03hc91fi7gyj77h38eouq3xxj",
+        "name": "securities_id",
+        "comment": "айди ценной бумаги",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hc92bn6mo9let5hg6anzvpr": {
+        "id": "03hc92bn6mo9let5hg6anzvpr",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "id",
+        "comment": "айди финансово отчёта",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hc93vhn1ck7r8k9lg65e5qs": {
+        "id": "03hc93vhn1ck7r8k9lg65e5qs",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "year",
+        "comment": "год ",
+        "dataType": "int",
+        "options": 0
+      },
+      "03hc93vidgy6zvo3ma3l2abxc": {
+        "id": "03hc93vidgy6zvo3ma3l2abxc",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "period",
+        "comment": "период ",
+        "dataType": "varchar(20)",
+        "options": 0
+      },
+      "03hc93vj7p5lvr1zxv8dr0jwk": {
+        "id": "03hc93vj7p5lvr1zxv8dr0jwk",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "accounting_standard",
+        "comment": "тип продаж",
+        "dataType": "varchar(10)",
+        "options": 0
+      },
+      "03hc93vjya5yte9494rt7x3zp": {
+        "id": "03hc93vjya5yte9494rt7x3zp",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "revenue",
+        "comment": "доход",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc93vkmkzrefmnpgd1jeilc": {
+        "id": "03hc93vkmkzrefmnpgd1jeilc",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "net_profit",
+        "comment": "чистая прибыль",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc93vl8wvfxuuy7ervvkz6e": {
+        "id": "03hc93vl8wvfxuuy7ervvkz6e",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "ebitda",
+        "comment": "ЕБИТДА",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc93vlv8pv8moy0mi6ko0kg": {
+        "id": "03hc93vlv8pv8moy0mi6ko0kg",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "total_assets",
+        "comment": "активы",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc93vmgie3vhpyuocfnycf7": {
+        "id": "03hc93vmgie3vhpyuocfnycf7",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "total_liabilities",
+        "comment": "обязательства",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc93vn7umznh5wmljzo8q9o": {
+        "id": "03hc93vn7umznh5wmljzo8q9o",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "equaty",
+        "comment": "собсвенный капитал",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc95kqc1gptoc25qva6nthe": {
+        "id": "03hc95kqc1gptoc25qva6nthe",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "source_url",
+        "comment": "ссылка на отчёт",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hc97ga6x1hjip20hn899cun": {
+        "id": "03hc97ga6x1hjip20hn899cun",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "publicsh_at",
+        "comment": "дата публикации",
+        "dataType": "timestamp",
+        "options": 0
+      },
+      "03hdbsr0ki7px9irt69ody57e": {
+        "id": "03hdbsr0ki7px9irt69ody57e",
+        "tableId": "03hc928zyjcxhkb484i6xx4i4",
+        "name": "companies_id",
+        "comment": "айди компании",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hc95v8azzut28hm0nc10wiv": {
+        "id": "03hc95v8azzut28hm0nc10wiv",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "id",
+        "comment": "айди ценной бумаги",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hc95v90d2i3a5h9potxgxbg": {
+        "id": "03hc95v90d2i3a5h9potxgxbg",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "ticker",
+        "comment": "тикер",
+        "dataType": "varchar(20)",
+        "options": 0
+      },
+      "03hc95v9pkzen29t92pvr3hdn": {
+        "id": "03hc95v9pkzen29t92pvr3hdn",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "isin",
+        "comment": "ИСИН",
+        "dataType": "varchar(12)",
+        "options": 0
+      },
+      "03hc95vacz0r1ns2ymqu2izwv": {
+        "id": "03hc95vacz0r1ns2ymqu2izwv",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "name",
+        "comment": "название",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hc95vb19zdmieq9zwj7zzts": {
+        "id": "03hc95vb19zdmieq9zwj7zzts",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "type",
+        "comment": "тип бумаги",
+        "dataType": "varchar(30)",
+        "options": 0
+      },
+      "03hc95vboo3d2evijae1wc1kk": {
+        "id": "03hc95vboo3d2evijae1wc1kk",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "board_id",
+        "comment": "режим торгов",
+        "dataType": "varchar(20)",
+        "options": 0
+      },
+      "03hc95vcc29xajp8m6jl3a0ck": {
+        "id": "03hc95vcc29xajp8m6jl3a0ck",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "currency_id",
+        "comment": "валюта торгов",
+        "dataType": "varchar(10)",
+        "options": 0
+      },
+      "03hc95vd0d6dwrb1uxeonh8tw": {
+        "id": "03hc95vd0d6dwrb1uxeonh8tw",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "lot_size",
+        "comment": "размер лота",
+        "dataType": "int",
+        "options": 0
+      },
+      "03hc95vdlmqu21vo1dsgqb59a": {
+        "id": "03hc95vdlmqu21vo1dsgqb59a",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "face_value",
+        "comment": "номинальная стоимость (для облигаций)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbqtotukqeiu2kxtbvo9w0": {
+        "id": "03hdbqtotukqeiu2kxtbvo9w0",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "is_active",
+        "comment": "торгуется ли сейчас",
+        "dataType": "boolean",
+        "default": "true",
+        "options": 8
+      },
+      "03hdbr0pdet63iq30599fyrc9": {
+        "id": "03hdbr0pdet63iq30599fyrc9",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "maturity_date",
+        "comment": "дата погашения (для облигаций)",
+        "dataType": "date",
+        "options": 0
+      },
+      "03hdj5166fuf9watkstal7pil": {
+        "id": "03hdj5166fuf9watkstal7pil",
+        "tableId": "03hc95tc1pas8alkv16hvguly",
+        "name": "face_uint",
+        "comment": "валюта номинала",
+        "options": 0
+      },
+      "03hc97nsfp7v8gddxief3etg3": {
+        "id": "03hc97nsfp7v8gddxief3etg3",
+        "tableId": "03hc97mf571ipwuw7aztwi1r5",
+        "name": "id",
+        "comment": "айди",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hc97nt45oogr7ltyi9r893q": {
+        "id": "03hc97nt45oogr7ltyi9r893q",
+        "tableId": "03hc97mf571ipwuw7aztwi1r5",
+        "name": "okved_code",
+        "comment": "код ОКВЭД",
+        "dataType": "varchar(10)",
+        "options": 0
+      },
+      "03hc97ntpf9vwcli63bfh2ee9": {
+        "id": "03hc97ntpf9vwcli63bfh2ee9",
+        "tableId": "03hc97mf571ipwuw7aztwi1r5",
+        "name": "okved_name",
+        "comment": "наиминование ОКВЭД",
+        "dataType": "text",
+        "options": 0
+      },
+      "03hc97nucnw7hktivbqdziiio": {
+        "id": "03hc97nucnw7hktivbqdziiio",
+        "tableId": "03hc97mf571ipwuw7aztwi1r5",
+        "name": "is_primary",
+        "comment": "главный род деятельности ",
+        "dataType": "bool",
+        "options": 8
+      },
+      "03hc97nuy2xeelybaz6yvrtpp": {
+        "id": "03hc97nuy2xeelybaz6yvrtpp",
+        "tableId": "03hc97mf571ipwuw7aztwi1r5",
+        "name": "activity_type",
+        "comment": "тип ОКВЭД",
+        "dataType": "varchar(30)",
+        "options": 0
+      },
+      "03hdbsta2bcllc4zvk6umbkvs": {
+        "id": "03hdbsta2bcllc4zvk6umbkvs",
+        "tableId": "03hc97mf571ipwuw7aztwi1r5",
+        "name": "companies_id",
+        "comment": "айди компании",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hc9821pylflbzxiwr4b7zrs": {
+        "id": "03hc9821pylflbzxiwr4b7zrs",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "id",
+        "comment": "айди метрики",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hc98252f086n9co1untvd0y": {
+        "id": "03hc98252f086n9co1untvd0y",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "roe",
+        "comment": "чистая прибыль / собственный капитал ",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc9825pt3f6z8jsqkpeja82": {
+        "id": "03hc9825pt3f6z8jsqkpeja82",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "debt_equity",
+        "comment": "долг / собственный капитал",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hc98hr3fh9albxvf7xbnsxz": {
+        "id": "03hc98hr3fh9albxvf7xbnsxz",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "calculated_at",
+        "comment": "дата расчётов ",
+        "dataType": "timestamp",
+        "options": 8
+      },
+      "03hc9av5ejt1322pplwwsvcux": {
+        "id": "03hc9av5ejt1322pplwwsvcux",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "roa",
+        "comment": "чистая прибыль / среднюю стоимость активов в процентах",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbrriik2msdufvh1u24ww9": {
+        "id": "03hdbrriik2msdufvh1u24ww9",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "payout_ratio",
+        "comment": "доля процентов по дивидендам ",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbrwvp0w7eccq2i6nmdipq": {
+        "id": "03hdbrwvp0w7eccq2i6nmdipq",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "revenue_growth",
+        "comment": "рост выручки г/г (%)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbs1o5icy67ef1tqzbzs94": {
+        "id": "03hdbs1o5icy67ef1tqzbzs94",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "period",
+        "comment": "период",
+        "dataType": "varchar(20)",
+        "options": 8
+      },
+      "03hdbs8bsut14jd8z5eytijex": {
+        "id": "03hdbs8bsut14jd8z5eytijex",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "debt_ebitda",
+        "comment": "долг / EBITDA",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbt4oy8wtl23mlhpq1dkec": {
+        "id": "03hdbt4oy8wtl23mlhpq1dkec",
+        "tableId": "03hc980wk62x2216bj9r6fgkp",
+        "name": "companies_id",
+        "comment": "айди компании",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hdbod30wnv7hq1riky9mfpp": {
+        "id": "03hdbod30wnv7hq1riky9mfpp",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "id",
+        "comment": "айди метрики ценной бумаги",
+        "dataType": "bigint",
+        "options": 10
+      },
+      "03hdbod3q4eozh76ap1g5le9i": {
+        "id": "03hdbod3q4eozh76ap1g5le9i",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "current_price",
+        "comment": "текущая цена",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbod4ekr12qbgyplamm9y9": {
+        "id": "03hdbod4ekr12qbgyplamm9y9",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "prev_price",
+        "comment": "предыдущая цена",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbod57wap9eg9g9k3dhhw1": {
+        "id": "03hdbod57wap9eg9g9k3dhhw1",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "change_precent",
+        "comment": "изменения в процентах",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdboy5pk1q5nfi54cruspuc": {
+        "id": "03hdboy5pk1q5nfi54cruspuc",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "volume",
+        "comment": "объем торгов",
+        "dataType": "bigint",
+        "options": 0
+      },
+      "03hdboy6csovttfr9mi2q5ct1": {
+        "id": "03hdboy6csovttfr9mi2q5ct1",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "pe",
+        "comment": "капитализация / прибыль (только акции)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdboy6z4gm4uvyx6kt7sp79": {
+        "id": "03hdboy6z4gm4uvyx6kt7sp79",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "pb",
+        "comment": "капитализация / балансовая цена акции (только акции)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdboy7lggobx7592iq8bl08": {
+        "id": "03hdboy7lggobx7592iq8bl08",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "div_yeld",
+        "comment": "дивидендная доходность (только акции)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdboy87xpedrvonb69z0lc0": {
+        "id": "03hdboy87xpedrvonb69z0lc0",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "nav",
+        "comment": "стоимость пая (только  ETF/ПИФ/ЗПИФ)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbpbd5kj0t2sh5dceen5s6": {
+        "id": "03hdbpbd5kj0t2sh5dceen5s6",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "aum",
+        "comment": "размер фонда (только  ETF/ПИФ/ЗПИФ)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbpef0lvj82tr1z2dw4z6k": {
+        "id": "03hdbpef0lvj82tr1z2dw4z6k",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "calculated_at",
+        "comment": "время обновления метрики",
+        "dataType": "timestamptz",
+        "options": 8
+      },
+      "03hdbpwa8y9a9099vf2ixyv66": {
+        "id": "03hdbpwa8y9a9099vf2ixyv66",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "ps",
+        "comment": "капитализация / годовая выручка (только акции)",
+        "dataType": "numeric",
+        "options": 0
+      },
+      "03hdbt1c8d9jc0jdn7l76lz50": {
+        "id": "03hdbt1c8d9jc0jdn7l76lz50",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "securities_id",
+        "comment": "айди ценной бумаги",
+        "dataType": "bigint",
+        "options": 8
+      },
+      "03hdbyvnpc0l9sg7gosfqz8ut": {
+        "id": "03hdbyvnpc0l9sg7gosfqz8ut",
+        "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+        "name": "quote_updated_at",
+        "comment": "время обновления котировок",
+        "dataType": "timestamp",
+        "options": 0
+      }
+    },
+    "relationshipEntities": {
+      "03hdbspn2enue2hkdc2jpmpky": {
+        "id": "03hdbspn2enue2hkdc2jpmpky",
+        "relationshipType": 2,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hc95tc1pas8alkv16hvguly",
+          "columnIds": [
+            "03hc95v8azzut28hm0nc10wiv"
+          ]
+        },
+        "end": {
+          "tableId": "03hc91fi7gyj77h38eouq3xxj",
+          "columnIds": [
+            "03hdbspn2enue2hkdc0t3lw27"
+          ]
+        }
+      },
+      "03hdbsr0ki7px9irt6chrjf3c": {
+        "id": "03hdbsr0ki7px9irt6chrjf3c",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hc91fi7gyj77h38eouq3xxj",
+          "columnIds": [
+            "03hc91oaupf2abnnb1azckfi4"
+          ]
+        },
+        "end": {
+          "tableId": "03hc928zyjcxhkb484i6xx4i4",
+          "columnIds": [
+            "03hdbsr0ki7px9irt69ody57e"
+          ]
+        }
+      },
+      "03hdbsta2guhk2p3y6q16sm8v": {
+        "id": "03hdbsta2guhk2p3y6q16sm8v",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hc91fi7gyj77h38eouq3xxj",
+          "columnIds": [
+            "03hc91oaupf2abnnb1azckfi4"
+          ]
+        },
+        "end": {
+          "tableId": "03hc97mf571ipwuw7aztwi1r5",
+          "columnIds": [
+            "03hdbsta2bcllc4zvk6umbkvs"
+          ]
+        }
+      },
+      "03hdbt1c8d9jc0jdn7nao631s": {
+        "id": "03hdbt1c8d9jc0jdn7nao631s",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hc95tc1pas8alkv16hvguly",
+          "columnIds": [
+            "03hc95v8azzut28hm0nc10wiv"
+          ]
+        },
+        "end": {
+          "tableId": "03hdbo6ha7qeovvgavnrtqx2j",
+          "columnIds": [
+            "03hdbt1c8d9jc0jdn7l76lz50"
+          ]
+        }
+      },
+      "03hdbt4oy8wtl23mlhsjjz4f6": {
+        "id": "03hdbt4oy8wtl23mlhsjjz4f6",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03hc91fi7gyj77h38eouq3xxj",
+          "columnIds": [
+            "03hc91oaupf2abnnb1azckfi4"
+          ]
+        },
+        "end": {
+          "tableId": "03hc980wk62x2216bj9r6fgkp",
+          "columnIds": [
+            "03hdbt4oy8wtl23mlhpq1dkec"
+          ]
+        }
+      }
+    }
+  }
+}

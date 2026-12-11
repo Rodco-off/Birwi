@@ -9,13 +9,14 @@ import (
 )
 
 type Config struct {
-	DBHost     string
-	DBPort     uint
-	UserDB     string
-	PasswordDB string
-	DBName     string
-	ServerPort string
-	DBSSLMode  string
+	DBHost            string
+	DBPort            uint
+	UserDB            string
+	PasswordDB        string
+	DBName            string
+	ServerPort        string
+	DBSSLMode         string
+	SecretTokenChecko string
 }
 
 type EnvType interface {
@@ -63,14 +64,20 @@ func NewConfig() (*Config, error) {
 		return nil, err
 	}
 
+	SecretTokenChecko, err := GetEnv[string]("TOKEN_CHECKO")
+	if err != nil {
+		return nil, err
+	}
+
 	return &Config{
-		DBHost:     DBHost,
-		DBPort:     DBPort,
-		UserDB:     UserDB,
-		PasswordDB: PasswordDB,
-		DBName:     DBName,
-		ServerPort: ServerPort,
-		DBSSLMode:  DBSSLMode,
+		DBHost:            DBHost,
+		DBPort:            DBPort,
+		UserDB:            UserDB,
+		PasswordDB:        PasswordDB,
+		DBName:            DBName,
+		ServerPort:        ServerPort,
+		DBSSLMode:         DBSSLMode,
+		SecretTokenChecko: SecretTokenChecko,
 	}, nil
 }
 

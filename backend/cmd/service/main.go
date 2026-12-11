@@ -25,10 +25,9 @@ func main() {
 	companyRepo := repository.NewCompanyRepository(conn)
 	//companyReportRepo := repository.NewCompanyReportRepository(conn)
 
-	handlSearchCompany := handler.NewSearchHandler(*companyRepo)
-	handlerGetCompany := handler.NewGetInfoCompanyHandler(*companyRepo)
+	companyHandl := handler.NewCompanyHandler(*companyRepo)
 
-	router := router.NewRouter(handlSearchCompany, handlerGetCompany)
+	router := router.NewRouter(companyHandl)
 
 	go func() {
 		log.Printf("Starting server on port %s", cfg.ServerPort)

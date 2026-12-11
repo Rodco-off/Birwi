@@ -8,7 +8,7 @@ import (
 	"github.com/labstack/echo/middleware"
 )
 
-func SessionMiddleware(next echo.HandlerFunc) echo.HandlerFunc {
+func Session(next echo.HandlerFunc) echo.HandlerFunc {
 	return func(cont echo.Context) error {
 		cookie, err := cont.Cookie("session_id")
 		if err != nil {
@@ -25,10 +25,10 @@ func SessionMiddleware(next echo.HandlerFunc) echo.HandlerFunc {
 	}
 }
 
-func LoggerMiddleware() echo.MiddlewareFunc {
+func Logger() echo.MiddlewareFunc {
 	return middleware.Logger()
 }
 
-func RecoverMiddleware() echo.MiddlewareFunc {
+func Recover() echo.MiddlewareFunc {
 	return middleware.Recover()
 }

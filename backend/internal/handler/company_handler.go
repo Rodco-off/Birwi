@@ -9,15 +9,15 @@ import (
 	"github.com/labstack/echo"
 )
 
-type SearchCompanyHandler struct {
+type CompanyHandler struct {
 	repo repository.CompanyRepository
 }
 
-func NewSearchHandler(repo repository.CompanyRepository) *SearchCompanyHandler {
-	return &SearchCompanyHandler{repo: repo}
+func NewCompanyHandler(repo repository.CompanyRepository) *CompanyHandler {
+	return &CompanyHandler{repo: repo}
 }
 
-func (handler *SearchCompanyHandler) SearchCompany(cont echo.Context) error {
+func (handler *CompanyHandler) Search(cont echo.Context) error {
 	query := cont.QueryParam("query")
 
 	if check := helpers.IsNumeric(query); check {
@@ -33,5 +33,16 @@ func (handler *SearchCompanyHandler) SearchCompany(cont echo.Context) error {
 	if err != nil {
 		return cont.JSON(http.StatusInternalServerError, map[string]any{"error": err.Error()})
 	}
+	return cont.JSON(http.StatusOK, company)
+}
+
+func (handler *CompanyHandler) GetInfo(cont echo.Context) error {
+	query := cont.QueryParam("query")
+	res, _ := strconv.ParseFloat(query, 64)
+	company, err := handler.repo.GetByINN(uint(res))
+	if err != nil {
+		return cont.JSON(http.StatusInternalServerError, map[string]any{"error": err.Error()})
+	}
+
 	return cont.JSON(http.StatusOK, company)
 }
