@@ -4,7 +4,6 @@ import (
 	"fmt"
 
 	"github.com/Rodco-off/Birwi/internal/config"
-	"github.com/Rodco-off/Birwi/internal/domain"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 )
@@ -21,15 +20,4 @@ func Connect(cfg *config.Config) (*gorm.DB, error) {
 	}
 
 	return db, err
-}
-
-func Migrate(db *gorm.DB) error {
-	return db.AutoMigrate(
-		&domain.Company{},
-		&domain.CompanyActivity{},
-		&domain.FinancialReports{},
-		&domain.CompanyMetrics{},
-		&domain.Security{},
-		&domain.SecurityMetrics{},
-	)
 }
