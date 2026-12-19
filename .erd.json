@@ -472,8 +472,9 @@
       "03hdj5166fuf9watkstal7pil": {
         "id": "03hdj5166fuf9watkstal7pil",
         "tableId": "03hc95tc1pas8alkv16hvguly",
-        "name": "face_uint",
+        "name": "face_unit",
         "comment": "валюта номинала",
+        "dataType": "float64",
         "options": 0
       },
       "03hc97nsfp7v8gddxief3etg3": {

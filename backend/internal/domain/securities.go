@@ -14,8 +14,7 @@ type Security struct {
 	FaceUnit     *string    `gorm:"type:varchar(10)"`
 	LotSize      *int       `gorm:"type:int"`
 	FaceValue    *float64   `gorm:"type:numeric"`
-	Price        *float64   `gorm:"type:numeric"`
-	IsActive     *bool      `gorm:"type:boolean;default:true"`
+	IsActive     bool       `gorm:"type:boolean;default:true"`
 	MaturityDate *time.Time `gorm:"type:date"`
 
 	SecurityMetrics []SecurityMetrics `gorm:"foreignKey:SecurityID;references:ID"`

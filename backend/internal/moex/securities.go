@@ -12,7 +12,7 @@ const COLUMNSMININFO = "secid,shortname,name,type,group,primary_boardid,isin,emi
 const EXTENDEDON = "iss.json=extended"
 const ONLYINFO = "iss.only=securities,marketdata"
 
-func (c *Client) getMinInfoSecurities() ([]minInfoSecurities, error) {
+func (c *Client) GetMinInfoSecurities() ([]minInfoSecurities, error) {
 	resp, err := c.Client.Get(fmt.Sprintf(
 		"%ssecurities.json?iss.meta=off&%s&securities.columns=%s",
 		c.BaseURL, EXTENDEDON, COLUMNSMININFO))
@@ -29,7 +29,7 @@ func (c *Client) getMinInfoSecurities() ([]minInfoSecurities, error) {
 	return res.Securities, nil
 }
 
-func (c *Client) getFullInfoSecurities(engine, market, board, ticker string) (fullInfoSecurities, error) {
+func (c *Client) GetFullInfoSecurities(engine, market, board, ticker string) (fullInfoSecurities, error) {
 	resp, err := c.Client.Get(fmt.Sprintf(
 		"%sengines/%s/markets/%s/boards/%s/securities/%s.json?iss.meta=off&%s&%s",
 		c.BaseURL, engine, market, board, ticker, EXTENDEDON, ONLYINFO))
