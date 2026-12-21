@@ -1,10 +1,10 @@
 package moex
 
-type responseMinInfo struct {
+type responseMinInfoSecurities struct {
 	Securities []minInfoSecurities `json:"securities"`
 }
 
-type responseFullInfo struct {
+type responseFullInfoSecurities struct {
 	Securities []fullInfoSecurities `json:"securities"`
 }
 

@@ -21,7 +21,7 @@ func (c *Client) GetMinInfoSecurities() ([]minInfoSecurities, error) {
 	}
 	defer resp.Body.Close()
 
-	var res responseMinInfo
+	var res responseMinInfoSecurities
 	if err := json.NewDecoder(resp.Body).Decode(&res); err != nil {
 		return nil, err
 	}
@@ -38,7 +38,7 @@ func (c *Client) GetFullInfoSecurities(engine, market, board, ticker string) (fu
 	}
 	defer resp.Body.Close()
 
-	var res responseFullInfo
+	var res responseFullInfoSecurities
 	if err := json.NewDecoder(resp.Body).Decode(&res); err != nil {
 		return fullInfoSecurities{}, err
 	}
