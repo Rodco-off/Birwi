@@ -1,7 +1,7 @@
 package domain
 
 type FindCompanyPayload struct {
-	EmitterID   int    `json:"emitter_id"`
+	EmitterID   uint   `json:"emitter_id"`
 	CompanyName string `json:"company_name"`
 }
 

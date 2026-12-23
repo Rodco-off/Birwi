@@ -19,6 +19,7 @@ type Company struct {
 	RegionName        *string `gorm:"type:text"`
 	OKOPFCode         *string `gorm:"type:varchar(10)"`
 	OKOPFName         *string `gorm:"type:text"`
+	MoexEmitterID     *uint   `gorm:"type:bigint"`
 	IsSanctioned      *bool   `gorm:"type:boolean"`
 	IsIllegalFinance  *bool   `gorm:"type:boolean"`
 	HasDisqualified   *bool   `gorm:"type:boolean"`
