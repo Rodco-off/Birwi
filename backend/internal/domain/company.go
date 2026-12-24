@@ -7,7 +7,7 @@ type Company struct {
 
 	INN               *string `gorm:"type:varchar(12);uniqueIndex"`
 	OGRN              *string `gorm:"type:varchar(15);uniqueIndex"`
-	KPP               *string `gorm:"type:varchar(9);uniqueIndex"`
+	KPP               *string `gorm:"type:varchar(9)"`
 	Name              *string `gorm:"type:text"`
 	ShortName         *string `gorm:"type:text"`
 	Address           *string `gorm:"type:text"`
@@ -19,7 +19,7 @@ type Company struct {
 	RegionName        *string `gorm:"type:text"`
 	OKOPFCode         *string `gorm:"type:varchar(10)"`
 	OKOPFName         *string `gorm:"type:text"`
-	MoexEmitterID     *uint   `gorm:"type:bigint"`
+	MoexEmitterID     *uint   `gorm:"type:bigint;uniqueIndex"`
 	IsSanctioned      *bool   `gorm:"type:boolean"`
 	IsIllegalFinance  *bool   `gorm:"type:boolean"`
 	HasDisqualified   *bool   `gorm:"type:boolean"`

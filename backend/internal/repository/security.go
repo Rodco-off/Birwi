@@ -30,3 +30,11 @@ func (repo *SecurityRepository) CheckHaveSecurity(ticker string) bool {
 
 	return true
 }
+
+func (r *SecurityRepository) LinkToCompany(companyID uint, emitterID uint) error {
+	return r.db.
+		Model(&domain.Security{}).
+		Where(&domain.Security{MoexEmitterID: &emitterID}).
+		Where("company_id IS NULL").
+		Update("company_id", companyID).Error
+}

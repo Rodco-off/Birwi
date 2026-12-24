@@ -3,6 +3,7 @@ package repository
 import (
 	"github.com/Rodco-off/Birwi/internal/domain"
 	"gorm.io/gorm"
+	"gorm.io/gorm/clause"
 )
 
 type CompanyRepository struct {
@@ -43,4 +44,33 @@ func (repo *CompanyRepository) GetByCompanyType(companyType string) (*[]domain.C
 		return nil, err
 	}
 	return &companies, nil
+}
+
+func (r *CompanyRepository) Upsert(company *domain.Company) error {
+	if company.MoexEmitterID == nil {
+		return r.db.Create(company).Error
+	}
+
+	err := r.db.Clauses(
+		clause.OnConflict{
+			Columns: []clause.Column{{Name: "moex_emitter_id"}},
+			DoUpdates: clause.AssignmentColumns([]string{
+				"name", "short_name", "inn", "ogrn", "status", "updated_at",
+			}),
+		},
+		clause.Returning{},
+	).Create(company).Error
+	if err != nil {
+		return err
+	}
+
+	if company.ID == 0 {
+		var existing domain.Company
+		if err := r.db.Where("moex_emitter_id = ?", *company.MoexEmitterID).
+			First(&existing).Error; err != nil {
+			return err
+		}
+		company.ID = existing.ID
+	}
+	return nil
 }
