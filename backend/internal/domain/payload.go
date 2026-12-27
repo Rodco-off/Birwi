@@ -9,3 +9,8 @@ type FetchCompanyFullPayload struct {
 	CompanyID uint   `json:"company_id"`
 	INN       string `json:"inn"`
 }
+
+type FetchCompanyReportsPayload struct {
+	CompanyID uint   `json:"company_id"`
+	INN       string `json:"inn"`
+}

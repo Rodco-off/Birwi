@@ -1,8 +1,10 @@
 package helpers
 
 import (
+	"fmt"
 	"strconv"
 	"strings"
+	"time"
 )
 
 func IsNumeric(value string) bool {
@@ -26,4 +28,25 @@ func RemoveTypeCompanyFromName(name string) string {
 		result = append(result, w)
 	}
 	return strings.Join(result, " ")
+}
+
+func StringPtrORNil(str string) *string {
+	if str == "" {
+		return nil
+	}
+
+	return &str
+}
+
+func GetRegistrationDateFromString(dateStr string) (*time.Time, error) {
+	if dateStr == "" {
+		return nil, fmt.Errorf("empty date string")
+	}
+
+	t, err := time.Parse("2006-01-02", dateStr)
+	if err != nil {
+		return nil, fmt.Errorf("failed to parse date string: %w", err)
+	}
+
+	return &t, nil
 }

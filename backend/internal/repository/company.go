@@ -1,6 +1,8 @@
 package repository
 
 import (
+	"fmt"
+
 	"github.com/Rodco-off/Birwi/internal/domain"
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
@@ -19,7 +21,13 @@ func (repo *CompanyRepository) Create(sub *domain.Company) error {
 }
 
 func (repo *CompanyRepository) Update(sub *domain.Company) error {
-	return repo.db.Save(sub).Error
+	if sub.ID == 0 {
+		return fmt.Errorf("company ID is zero")
+	}
+	if sub.MoexEmitterID == nil {
+		return fmt.Errorf("company MoexEmitterID is nil")
+	}
+	return repo.db.Model(&domain.Company{}).Where("id = ?", sub.ID).Updates(sub).Error
 }
 
 func (repo *CompanyRepository) GetByName(name string) (*domain.Company, error) {
